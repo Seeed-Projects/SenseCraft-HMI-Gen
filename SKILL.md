@@ -3,7 +3,7 @@ name: sensecraft-hmi-gen
 description: Generate beautiful web content for SenseCraft HMI e-ink displays. AI-powered layout selection, e-ink optimization. Creates artistic, minimalist pages optimized for e-ink screens (800x480 to 1600x1200).
 ---
 
-# SenseCraft HMI Content Generator
+# SenseCraft HMI Web Content Generator
 
 Generate stunning, e-ink optimized web content with AI-powered design.
 
